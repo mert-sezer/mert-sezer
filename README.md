@@ -1,6 +1,6 @@
-# Hey, I'm Mert 👋
+﻿# Hey, I'm Mert 👋
 
-Full Stack Developer from **Eskişehir, Turkey**. I build things for the web and beyond, mostly with **Java**, **.NET** and **React**. I like clean code, good coffee, and APIs that return what the docs say they return.
+Full Stack Developer from **Eskişehir, Türkiye**. I build things for the web and beyond, mostly with **Java**, **.NET** and **React**. I like clean code, good coffee, and APIs that return what the docs say they return.
 
 ## 🧰 What I work with
 
